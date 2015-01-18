@@ -1,7 +1,10 @@
 Once Upon A Doodle is an action-adventure party game, where your friends help you craft your hero's story by drawing in enemies, weapons, powerups and more. 
 
-###Key Page Navigation:
+There are two key components for the game, the main [[gameplay]] section, which is played by one player on a PC or Console, and the [[Creator App]] which is used by friends or other players who would like to connect to your game. 
 
+This is essentially creating two game experiences, each with their own core mechanic and supporting mechanics. 
+
+###Key Page Navigation:
 * [[Gameplay]]
 * [[Creator App]]
 * [[Marketing]]
