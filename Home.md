@@ -1,7 +1,7 @@
-Once Upon A Doodle Wiki Home
+Once Upon A Doodle is an action-adventure party game, where your friends help you craft your hero's story by drawing in enemies, weapons, powerups and more. 
 
-[[Gameplay]]
+###Key Page Navigation:
 
-[[Creator App]]
-
-[[Marketing]]
+*[[Gameplay]]
+*[[Creator App]]
+*[[Marketing]]
