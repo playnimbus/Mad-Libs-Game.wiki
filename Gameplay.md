@@ -1,4 +1,4 @@
-*Also referred to as the main game* 
+The main gameplay of Once Upon A Doodle is a rogue-like action-adventure game in which the player fights from room to room trying to survive as long as they can. 
 
 ##Core Mechanic
 * The player creates a hero that sets out to .... **WE NEED TO DECIDE ON THE CORE MECHANIC OF THE MAIN GAME**
