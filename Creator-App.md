@@ -2,10 +2,10 @@ The creator app is what will be used by the players who are creating objects for
 
 #Key Mechanics:
 ##Core Mechanic
-XYZ
+The core mechanic for the creator app is to be able to draw the objects that will be represented in the [[main game|gameplay]]. These objects include [[enemies]], [[weapons]], and [[powerups]], and are received from the game via a [[room code|room codes]]
 
 ##Supported Features
-XYZ
+* Adding attributes and skills to the created objects. 
 
 ##Creator App Goals
 * XYZ
