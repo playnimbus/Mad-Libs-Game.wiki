@@ -1,2 +1,7 @@
 Once Upon A Doodle Wiki Home
-[[Features]]
+
+[[Gameplay]]
+
+[[Drawing App]]
+
+[[Marketing]]
