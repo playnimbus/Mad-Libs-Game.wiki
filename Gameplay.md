@@ -7,3 +7,10 @@
 * [[Room Codes]] to allow the connectivity of other players via the [[Creator App]]
 
 ##Gameplay Goals
+
+#Platforms
+##PC/Mac
+PC/Mac is the main target for the game's release. 
+
+##Console 
+Console is a future possibility through ID@Xbox and Playstation 4's indie program, but not planned for release. 
