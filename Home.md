@@ -2,6 +2,6 @@ Once Upon A Doodle is an action-adventure party game, where your friends help yo
 
 ###Key Page Navigation:
 
-*[[Gameplay]]
-*[[Creator App]]
-*[[Marketing]]
+* [[Gameplay]]
+* [[Creator App]]
+* [[Marketing]]
