@@ -9,4 +9,4 @@
 * An occasional sale price for the app will be for **$0.99c** to help boost conversion rates on sale days. 
 
 ##Additional Monetization:
-TBD
+* Potential expansions with additional object types, environments, and features. **TBD**
