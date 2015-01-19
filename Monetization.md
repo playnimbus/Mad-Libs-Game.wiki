@@ -1,7 +1,7 @@
 
 ##Main Game Monetization
-* Base launch price of **19.99** on all major PC/Mac distribution platforms, including Steam, Desura, and Humble.
-* Sale price from **9.99** to **14.99** depending on types of sales. 
+* Base launch price of **$19.99** on all major PC/Mac distribution platforms, including Steam, Desura, and Humble.
+* Sale price from **$9.99** to **$14.99** depending on types of sales. 
 
 ##Creator App Monetization 
 * Base app will be free with a handful of features and add-ons. 
