@@ -6,10 +6,10 @@ This is essentially creating two game experiences, each with their own core mech
 
 ###Production Lists:
 Feature lists for the various stages of production for the game. 
-[[Mass DiGI Prototype]]
-[[Pre-Alpha]]
-[[Alpha]]
-[[Beta]]
+* [[Mass DiGI Prototype]]
+* [[Pre-Alpha]]
+* [[Alpha]]
+* [[Beta]]
 
 ###Key Page Navigation:
 * [[Gameplay]]
