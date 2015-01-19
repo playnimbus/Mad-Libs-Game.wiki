@@ -6,6 +6,7 @@ This is essentially creating two game experiences, each with their own core mech
 
 ###Key Page Navigation:
 * [[Gameplay]]
+* * [[Weapon Types|Weapons]]
 * [[Creator App]]
 * [[Ascetics]]
 * [[Monetization]]
