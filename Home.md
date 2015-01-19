@@ -10,6 +10,6 @@ This is essentially creating two game experiences, each with their own core mech
     * [[Enemy Types|Enemies]]
     * [[Powerups & Buffs|Buffs]]
 * [[Creator App]]
-* [[Ascetics]]
+* [[Aesthetics]]
 * [[Monetization]]
 * [[Technology]]
