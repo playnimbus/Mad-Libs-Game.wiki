@@ -20,6 +20,7 @@ Feature lists for the various stages of production for the game.
 * [[Aesthetics]]
 * [[Monetization]]
 * [[Technology]]
+* [[Marketing]]
 
 ###Other Important Links:
 * [PlayNimbus.com](http://playnimbus.com)
