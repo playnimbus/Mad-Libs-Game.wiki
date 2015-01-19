@@ -1,7 +1,7 @@
 The main gameplay of Once Upon A Doodle is a rogue-like action-adventure game in which the player fights from room to room trying to survive as long as they can. 
 
 ##Core Mechanic
-* The player creates a hero that sets out to .... **WE NEED TO DECIDE ON THE CORE MECHANIC OF THE MAIN GAME**
+* The player creates a hero that sets out to .... *WE NEED TO DECIDE ON THE CORE MECHANIC OF THE MAIN GAME -- Possibly of something where the player is setting out to defeat the artists somehow.* 
 
 ##Supporting Mechanics
 * [[Room Codes]] to allow the connectivity of other players via the [[Creator App]]
