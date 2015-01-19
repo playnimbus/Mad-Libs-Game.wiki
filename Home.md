@@ -4,7 +4,7 @@ There are two key components for the game, the main [[gameplay section|gameplay]
 
 This is essentially creating two game experiences, each with their own core mechanic and supporting mechanics. 
 
-###Production Lists:
+###Production:
 Feature lists for the various stages of production for the game. 
 * [[Mass DiGI Prototype]]
 * [[Pre-Alpha]]
