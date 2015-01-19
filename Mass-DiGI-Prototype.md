@@ -5,6 +5,7 @@ The Mass DiGI Prototype should have the core features as a small vertical slice,
 ##Features:
 * Basic Controls For Players 
 * [[Creator App]] Allows For Sending/Receiving of Drawings & Traits
+* Design 
 
 ##Goals:
 * Have a playable vertical slice done by game challenge. 
