@@ -10,7 +10,7 @@ The main gameplay of Once Upon A Doodle is a rogue-like action-adventure game in
 
 #Platforms
 ##PC/Mac
-PC/Mac is the main target for the game's release. 
+PC/Mac is the main target for the game's release. The goal is to have the game released on Steam, Desura, Humble Bundle and available on our own website. More information in [[monetization]].
 
 ##Console 
 Console is a future possibility through ID@Xbox and Playstation 4's indie program, but not planned for release. 
