@@ -13,3 +13,8 @@ This is essentially creating two game experiences, each with their own core mech
 * [[Aesthetics]]
 * [[Monetization]]
 * [[Technology]]
+
+###Other Important Links:
+* [PlayNimbus.com](http://playnimbus.com)
+* [Twitter: @UponADoodle](http://twitter.com/uponadoodle)
+* [Facebook](http://facebook.com/onceuponadoodlegame)
