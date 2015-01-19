@@ -10,13 +10,15 @@
 ##Alpha
 * "Reveal/Announcement" trailer, screenshots, press blast, etc. 
 * Announce open beta coming soon. 
-* Active reveal of features. 
+* Active reveal of features leading up to beta release.
 * Development blogs/updates.
+* Frequent development streams. 
 
 ##Beta
 * Beta release trailer, screenshots and press blasts.
 
 ##Post-Beta
+* Polished reveals of features and apps. 
 
 ##Launch
 * Launch trailer, screenshots and press blasts. 
