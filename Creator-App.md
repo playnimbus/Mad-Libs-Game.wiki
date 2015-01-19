@@ -13,3 +13,11 @@ The core mechanic for the creator app is to be able to draw the objects that wil
 
 #Server Connectivity
 
+#Platforms
+The Creator App will be available at launch on iOS and Android. It will be a stripped down version of the Once Upon A Doodle game, and have just the ability to connect to games and create content for them. They will not be able to control the player in real time. 
+
+Each version of the Creator App may have platform specific features, but will retain the main core features across all platforms.
+##iOS
+##Android
+##Web (HTML5)
+The Web/HTML5 version of the Creator App will be available post-launch. The goal and reasoning for having a HTML5 version of the app is universal support for the creator, allowing any device to connect to a game and create objects. 
